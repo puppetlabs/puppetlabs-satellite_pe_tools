@@ -1,5 +1,7 @@
 # satellite_pe_tools
 
+> **This module is no longer supported and will be deprecated in the future.** Puppet no longer supports `puppetlabs-satellite_pe_tools`. The latest release (4.2.0) supports only Puppet versions earlier than 8.
+
 #### Table of Contents
 
 1. [Description](#description)
@@ -203,4 +205,4 @@ This module was built by Puppet specifically for use with Puppet Enterprise (PE)
 
 If you run into an issue with this module, or if you would like to request a feature, please [file a ticket](https://tickets.puppet.com/browse/MODULES/).
 
-If you are having problems getting this module up and running, please [contact Support](http://puppet.com/services/customer-support).
+This module is no longer supported, so Puppet Support can't help with problems getting it up and running.
